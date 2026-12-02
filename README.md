@@ -7,7 +7,7 @@ and the software around them.
 
 - I'm currently a PhD student: physics-informed neural networks (PINNs) and tumor growth models for uncertainty-aware glioma segmentation
 - MSc Erasmus Mundus in Medical Imaging and Applications (Girona, Cassino, Dijon)
-- Computer engineer, INSEA Rabat
+- Computer engineer
 
 
 ## Featured work
