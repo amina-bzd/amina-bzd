@@ -13,7 +13,6 @@ and the software around them.
 ## Featured work
 | Project | What it does | Stack |
 |---|---|---|
-
 | lvo-detection-cta | Large vessel occlusion localisation on CT angiography | PyTorch, MONAI |
 | brain-tissue-segmentation | EM vs atlas-guided EM vs U-Net on brain MRI | Python, SimpleITK, PyTorch |
 | lung-ct-registration | elastix vs VoxelMorph on lung CT | elastix, PyTorch |
@@ -23,4 +22,4 @@ and the software around them.
 Python · PyTorch · MONAI · nnU-Net · SimpleITK · elastix · SQL · Java / Spring Boot · Docker
 
 ## Contact
-aminabouzid01@gmail.com · [LinkedIn](https://www.linkedin.com/in/bouzid-amina/) · 
+aminabouzid01@gmail.com · [LinkedIn](https://www.linkedin.com/in/bouzid-amina/) · [Google Scholar](https://scholar.google.com/citations?hl=es&user=fHO43jgAAAAJ)
